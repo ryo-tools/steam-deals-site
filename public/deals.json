@@ -13,6 +13,19 @@
     "link": "https://www.cheapshark.com/redirect?dealID=Kdhb7bEGkEKf6Svg26n27MZD1Xa9XkAvWjTfAdqXnK0%3D"
   },
   {
+    "id": "cNncHJ81ixT9rBUIyjXiQY5UA3Tpc7sVTxoZkycYEwo%3D",
+    "title": "Strange Brigade - Deluxe Edition",
+    "salePrice": "$3.99",
+    "normalPrice": "$79.99",
+    "salePriceNum": 3.99,
+    "savingsNum": 95,
+    "savings": "95% OFF",
+    "thumb": "https://sttc.gamersgate.com/images/product/strange-brigade-deluxe-edition/cover-180-0ff6d5.jpg",
+    "steamAppID": null,
+    "storeID": "15",
+    "link": "https://www.cheapshark.com/redirect?dealID=cNncHJ81ixT9rBUIyjXiQY5UA3Tpc7sVTxoZkycYEwo%3D"
+  },
+  {
     "id": "YppyX65ewIccg9x10DTaWjY3wUuc9UxGD0UGFOe73Zs%3D",
     "title": "Learn Japanese to Survive Complete Pack",
     "salePrice": "$2.49",
@@ -635,18 +648,5 @@
     "steamAppID": "330020",
     "storeID": "15",
     "link": "https://www.cheapshark.com/redirect?dealID=0u9FkUaBOpMEVpkltZU5qNGGsPhEZwuLygMJxYT%2FiVc%3D"
-  },
-  {
-    "id": "VZnJ8XBU%2BLUXL5thmbMU9ijktp%2FsMMs4N5%2FuTGieeKo%3D",
-    "title": "Frostpunk: On The Edge",
-    "salePrice": "$1.49",
-    "normalPrice": "$12.99",
-    "salePriceNum": 1.49,
-    "savingsNum": 89,
-    "savings": "89% OFF",
-    "thumb": "https://sttc.gamersgate.com/images/product/frostpunk-on-the-edge/cover-180-97cec7.jpg",
-    "steamAppID": null,
-    "storeID": "15",
-    "link": "https://www.cheapshark.com/redirect?dealID=VZnJ8XBU%2BLUXL5thmbMU9ijktp%2FsMMs4N5%2FuTGieeKo%3D"
   }
 ]
