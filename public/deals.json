@@ -221,6 +221,19 @@
     "link": "https://www.cheapshark.com/redirect?dealID=kWrYODgybpD%2BBmxVEiSrM7w4ZQBRCndMxBznC4%2B7NTs%3D"
   },
   {
+    "id": "Kdhb7bEGkEKf6Svg26n27MZD1Xa9XkAvWjTfAdqXnK0%3D",
+    "title": "Encased: A Sci-Fi Post-Apocalyptic RPG",
+    "salePrice": "$1.49",
+    "normalPrice": "$29.99",
+    "salePriceNum": 1.49,
+    "savingsNum": 95,
+    "savings": "95% OFF",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/921800/capsule_231x87.jpg?t=1669389314",
+    "steamAppID": "921800",
+    "storeID": "15",
+    "link": "https://www.cheapshark.com/redirect?dealID=Kdhb7bEGkEKf6Svg26n27MZD1Xa9XkAvWjTfAdqXnK0%3D"
+  },
+  {
     "id": "uhZ1XuhrRdMjEB57U0Q0as%2B3D8dJ2fU2C%2BTGZCl6U2g%3D",
     "title": "Brunch Club",
     "salePrice": "$0.71",
@@ -635,18 +648,5 @@
     "steamAppID": "419080",
     "storeID": "15",
     "link": "https://www.cheapshark.com/redirect?dealID=IuuCHDXqrBuXm0kIstwiLXH1UfELOEiFSLFJX7atltw%3D"
-  },
-  {
-    "id": "fLFKqndiJlElONLTCRSKcGm%2BvMAGzinCfbiWhES%2B4nQ%3D",
-    "title": "Jump Stars",
-    "salePrice": "$0.79",
-    "normalPrice": "$9.99",
-    "salePriceNum": 0.79,
-    "savingsNum": 92,
-    "savings": "92% OFF",
-    "thumb": "https://sttc.gamersgate.com/images/product/jump-stars/cover-180-5b7dd7.jpg",
-    "steamAppID": null,
-    "storeID": "15",
-    "link": "https://www.cheapshark.com/redirect?dealID=fLFKqndiJlElONLTCRSKcGm%2BvMAGzinCfbiWhES%2B4nQ%3D"
   }
 ]
