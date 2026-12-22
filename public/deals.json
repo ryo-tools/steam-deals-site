@@ -455,6 +455,19 @@
     "link": "https://www.cheapshark.com/redirect?dealID=qFyCPxgzFtDNxH2Jhob7zuYJvFvc04jVs3itDRQ3rqU%3D"
   },
   {
+    "id": "uu3Jyptw5OyTE0C69x%2Bl2S0UfbfvrlIacP%2BRrgysuwQ%3D",
+    "title": "Zombie Army Trilogy",
+    "salePrice": "$3.37",
+    "normalPrice": "$44.99",
+    "salePriceNum": 3.37,
+    "savingsNum": 93,
+    "savings": "93% OFF",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301640/capsule_231x87.jpg?t=1734453776",
+    "steamAppID": "301640",
+    "storeID": "15",
+    "link": "https://www.cheapshark.com/redirect?dealID=uu3Jyptw5OyTE0C69x%2Bl2S0UfbfvrlIacP%2BRrgysuwQ%3D"
+  },
+  {
     "id": "tb99Ems2jIfgXLbi8I8m3wRUsEMbMre8cEL%2BC0u0S%2F4%3D",
     "title": "Valhalla Hills",
     "salePrice": "$0.55",
@@ -635,18 +648,5 @@
     "steamAppID": "46450",
     "storeID": "15",
     "link": "https://www.cheapshark.com/redirect?dealID=z5NI%2FYNmSDgUjoHPoosSeXxMpuYMZjoT679MQQs%2BWA0%3D"
-  },
-  {
-    "id": "N7FiYm7XAfXpPTTX2DhmKBJhBAaIoJho03KRcd86vAI%3D",
-    "title": "Dogfight 1942",
-    "salePrice": "$0.79",
-    "normalPrice": "$9.99",
-    "salePriceNum": 0.79,
-    "savingsNum": 92,
-    "savings": "92% OFF",
-    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/217790/capsule_231x87.jpg?t=1589357017",
-    "steamAppID": "217790",
-    "storeID": "15",
-    "link": "https://www.cheapshark.com/redirect?dealID=N7FiYm7XAfXpPTTX2DhmKBJhBAaIoJho03KRcd86vAI%3D"
   }
 ]
