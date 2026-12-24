@@ -611,19 +611,6 @@
     "link": "https://www.cheapshark.com/redirect?dealID=w4%2B9ypfvNW2%2BJhyI7jInX5yjlRfsRFXc8evDjDQcaeU%3D"
   },
   {
-    "id": "OaSDMeTxakx5nFTHapWIxJsDqGtdAsQUXQv%2FUQGHGT4%3D",
-    "title": "Train Valley",
-    "salePrice": "$0.79",
-    "normalPrice": "$9.99",
-    "salePriceNum": 0.79,
-    "savingsNum": 92,
-    "savings": "92% OFF",
-    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/353640/capsule_231x87.jpg?t=1759826867",
-    "steamAppID": "353640",
-    "storeID": "15",
-    "link": "https://www.cheapshark.com/redirect?dealID=OaSDMeTxakx5nFTHapWIxJsDqGtdAsQUXQv%2FUQGHGT4%3D"
-  },
-  {
     "id": "EeoTIJqSDKoKI52YipVxvQaR332hl7nYKv3epb0zFqc%3D",
     "title": "Holy Avatar vs Maidens of the Dead",
     "salePrice": "$0.79",
@@ -648,5 +635,18 @@
     "steamAppID": "46450",
     "storeID": "15",
     "link": "https://www.cheapshark.com/redirect?dealID=z5NI%2FYNmSDgUjoHPoosSeXxMpuYMZjoT679MQQs%2BWA0%3D"
+  },
+  {
+    "id": "N7FiYm7XAfXpPTTX2DhmKBJhBAaIoJho03KRcd86vAI%3D",
+    "title": "Dogfight 1942",
+    "salePrice": "$0.79",
+    "normalPrice": "$9.99",
+    "salePriceNum": 0.79,
+    "savingsNum": 92,
+    "savings": "92% OFF",
+    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/217790/capsule_231x87.jpg?t=1589357017",
+    "steamAppID": "217790",
+    "storeID": "15",
+    "link": "https://www.cheapshark.com/redirect?dealID=N7FiYm7XAfXpPTTX2DhmKBJhBAaIoJho03KRcd86vAI%3D"
   }
 ]
